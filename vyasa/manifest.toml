@@ -5,7 +5,7 @@ schema = 1
 [app]
 id = "vyasa"
 name = "Vyasa"
-version = "0.4.7"
+version = "0.4.8"
 homepage = "https://github.com/vyasa-cms/vyasa"
 health = "/readyz"
 admin_path = "/admin"
@@ -16,13 +16,13 @@ kind = "binary"
 workdir = "exec_dir"
 args = ["serve"]
 [run.binary."x86_64-linux"]
-url = "https://github.com/vyasa-cms/vyasa/releases/download/v0.4.7/vyasa-0.4.7-x86_64-unknown-linux-gnu.tar.gz"
-sha256 = "2d605775e0722754bdf2602771e1cf775e93a1e9650265149ecaca2723863c2a"
-exec = "vyasa-0.4.7-x86_64-unknown-linux-gnu/vyasa"
+url = "https://github.com/vyasa-cms/vyasa/releases/download/v0.4.8/vyasa-0.4.8-x86_64-unknown-linux-gnu.tar.gz"
+sha256 = "0b9d2cdefa0feef22802b52df5c015a06c4f00beae61431b30b603dbfe822bd7"
+exec = "vyasa-0.4.8-x86_64-unknown-linux-gnu/vyasa"
 [run.binary."aarch64-linux"]
-url = "https://github.com/vyasa-cms/vyasa/releases/download/v0.4.7/vyasa-0.4.7-aarch64-unknown-linux-gnu.tar.gz"
-sha256 = "fc65421617881638c200b44c403f88ed22eb2c2f28afae8ab342da256e373d68"
-exec = "vyasa-0.4.7-aarch64-unknown-linux-gnu/vyasa"
+url = "https://github.com/vyasa-cms/vyasa/releases/download/v0.4.8/vyasa-0.4.8-aarch64-unknown-linux-gnu.tar.gz"
+sha256 = "59115e57807caed5ee27ead4830555b3513876f1daf7618d8381c480d585f7c7"
+exec = "vyasa-0.4.8-aarch64-unknown-linux-gnu/vyasa"
 
 [needs]
 postgres = ">=16"
